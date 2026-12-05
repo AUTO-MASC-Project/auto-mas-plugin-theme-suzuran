@@ -41,5 +41,6 @@
     "brand.avatar": "avatar.jpg",
     "brand.favicon": "favicon.png",
     "background.workspace": "workspace.webp"
-  }
+  },
+  "portraitBackground": "workspace-portrait.webp"
 }
